@@ -56,14 +56,31 @@ End-to-end applied AI, edge DSP acquisition, mobile offline-first intelligence, 
 
 ## Public Repositories
 
+### AI & Agents
+
 | System | Scope & Architecture | Core Stack |
 | :--- | :--- | :--- |
 | **[Multi-Agent LLMOps Guardrail Engine (`aegis-agent-mesh`)](https://github.com/Sochoaq/aegis-agent-mesh)** | 5-agent self-reflective state graph with Hybrid BM25+Cosine RRF-RAG, Critic query rewriting, SQLite Episodic Memory, Interactive Console & OpenAPI 3.1, and 15-scenario evals. | `Python` · `Pydantic v2` · `RRF-RAG` · `SQLite` · `Docker` |
 | **[Multi-Agent LLM Orchestrator (`ai-job-hunter`)](https://github.com/Sochoaq/ai-job-hunter)** | Autonomous multi-agent evaluation, prompt-injection sanitization guards, semantic routing, and dual-engine `LaTeX`/`PyMuPDF` synthesis with `SQLite` analytics. | `Python` · `Gemini/Claude SDK` · `Pydantic` · `SQLite` |
+
+### Web & Software
+
+| System | Scope & Architecture | Core Stack |
+| :--- | :--- | :--- |
+| **[Project Management Platform (`project-manager`)](https://github.com/Sochoaq/project-manager)** | Full-stack planning and milestone tracking web platform structured with separate REST API and SPA layers. | `Angular` · `Node.js` · `Express` |
+| **[Competitive Logistics Engine (`Database-System`)](https://github.com/Sochoaq/Database-System)** | Operational data management desktop platform for multi-stage cycling logistics (*Vuelta a Colombia*) with transactional schemas. | `Python` · `PyQt5` · `SQLite` · `SQL` |
+
+### IoT & Telemetry
+
+| System | Scope & Architecture | Core Stack |
+| :--- | :--- | :--- |
 | **[Circadian Photometry & ML Platform (`light-well`)](https://github.com/Sochoaq/light-well)** | ESP32-C3 multispectral CIE 1931 / mEDI edge engine, Tuya HMAC-SHA256 actuation, Supabase telemetry, and Python spectral regime classifier (`100%` 5-fold CV). | `Python` · `C++` · `ESP32-C3` · `Supabase` |
 | **[Long-Range RF Telemetry (`Proyecto-Antenas`)](https://github.com/Sochoaq/Proyecto-Antenas)** | Field environmental telemetry link utilizing `LoRa` transceivers, directional `Yagi-Uda` antennas, and `ESP32` nodes. | `ESP32` · `LoRa` · `RF Design` · `C++` |
-| **[Competitive Logistics Engine (`Database-System`)](https://github.com/Sochoaq/Database-System)** | Operational data management desktop platform for multi-stage cycling logistics (*Vuelta a Colombia*) with transactional schemas. | `Python` · `PyQt5` · `SQLite` · `SQL` |
-| **[Project Management Platform (`project-manager`)](https://github.com/Sochoaq/project-manager)** | Full-stack planning and milestone tracking web platform structured with separate REST API and SPA layers. | `Angular` · `Node.js` · `Express` |
+
+### FPGA & Verilog
+
+| System | Scope & Architecture | Core Stack |
+| :--- | :--- | :--- |
 | **[Autonomous Sumo Robotics (`Robotsumo`)](https://github.com/Sochoaq/Robotsumo)** | Hardware state-machine controller synthesized in Verilog HDL on a `Zybo Z7-10` FPGA interfacing ultrasonic, IR, and 12 V power stages. | `Verilog HDL` · `FPGA` · `Zybo Z7-10` |
 | **Verilog HDL IP Cores** | Modular hardware drivers: [`HC-SR04-ultrasonido`](https://github.com/Sochoaq/HC-SR04-ultrasonido) · [`LCD-16x2`](https://github.com/Sochoaq/LCD-16x2) · [`Sumador`](https://github.com/Sochoaq/Sumador) | `Verilog HDL` · `Digital Logic` |
 
